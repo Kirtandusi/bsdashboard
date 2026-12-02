@@ -365,7 +365,7 @@ function App() {
     try {
       const outputPath = await save({
         title: `Export recording as ${format.toUpperCase()}`,
-        defaultPath: `RoryMetrics-${recording.id}.${format}`,
+        defaultPath: `Metrics-${recording.id}.${format}`,
         filters: [{ name: format.toUpperCase(), extensions: [format] }],
       });
       if (!outputPath) return;
@@ -530,7 +530,7 @@ function App() {
       <aside className="sidebar">
         <div className="brand">
           <div className="brand-mark"><Activity size={19} strokeWidth={2.5} /></div>
-          <span>RoryMetrics</span>
+          <span>Metrics</span>
         </div>
         <div className="workspace-label">WORKSPACE</div>
         <nav className="nav-list" aria-label="Main navigation">
@@ -546,7 +546,7 @@ function App() {
           <div className="sidebar-status"><span className="status-dot" />{device ? "All systems operational" : error ? "Device unavailable" : "Connecting to device"}</div>
           <button className="nav-item settings-button" type="button" onClick={() => setDetailPanel("preferences")}><Settings2 size={17} /> Preferences</button>
           <div className="profile">
-            <div className="profile-avatar">R</div>
+            <div className="profile-avatar">M</div>
             <div><strong>Personal device</strong><small>Local dashboard</small></div>
             <ChevronDown size={15} className="profile-chevron" />
           </div>
@@ -561,7 +561,7 @@ function App() {
             <button className={`icon-button ${refreshing ? "spinning" : ""}`} onClick={() => void refresh()} aria-label="Refresh device information" title="Refresh now">
               <RefreshCw size={16} />
             </button>
-            <button className="help-button" type="button" onClick={() => setDetailPanel("device")} aria-label="About RoryMetrics and this device"><CircleHelp size={17} /></button>
+            <button className="help-button" type="button" onClick={() => setDetailPanel("device")} aria-label="About Metrics and this device"><CircleHelp size={17} /></button>
           </div>
         </header>
 
@@ -966,7 +966,7 @@ function App() {
             </div>
           </section>
 
-          <footer className="page-footer"><span><Wifi size={13} /> Running entirely on your device</span><span>RoryMetrics <b>·</b> No data leaves this machine</span></footer>
+          <footer className="page-footer"><span><Wifi size={13} /> Running entirely on your device</span><span>Metrics <b>·</b> No data leaves this machine</span></footer>
         </div>
       </section>
     </main>
@@ -1426,7 +1426,7 @@ function ResourceDetailsModal({
     memory: "Physical memory and swap usage.",
     storage: "Capacity and filesystem information for mounted volumes.",
     device: "System identity, software, and hardware summary.",
-    preferences: "Customize how RoryMetrics monitors this device.",
+    preferences: "Customize how Metrics monitors this device.",
     volume: "Navigate folders, filter files, and inspect this volume.",
     process: "Process information.",
       }[panel];

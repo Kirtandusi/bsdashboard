@@ -1,5 +1,5 @@
 [package]
-name = "rorymetrics"
+name = "metrics"
 version = "0.1.0"
 description = "A live device information dashboard"
 authors = ["you"]

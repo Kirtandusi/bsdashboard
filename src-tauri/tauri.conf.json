@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "RoryMetrics",
+  "productName": "Metrics",
   "version": "0.1.0",
   "identifier": "com.rorymetrics.desktop",
   "build": {
@@ -12,7 +12,7 @@
   "app": {
     "windows": [
       {
-        "title": "RoryMetrics — Device overview",
+        "title": "Metrics — Device overview",
         "width": 1280,
         "height": 850,
         "minWidth": 980,
@@ -30,6 +30,6 @@
     "icon": [],
     "category": "Utility",
     "shortDescription": "A live device information dashboard",
-    "longDescription": "RoryMetrics is a modern, live overview of your device hardware and operating system."
+    "longDescription": "Metrics is a modern, live overview of your device hardware and operating system."
   }
 }

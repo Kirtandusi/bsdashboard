@@ -444,7 +444,7 @@ fn start_recording(
     database
         .execute(
             "INSERT INTO recordings (title, started_at) VALUES (?1, ?2)",
-            params!["RoryMetrics recording", started_at],
+            params!["Metrics recording", started_at],
         )
         .map_err(|error| format!("Could not start recording: {error}"))?;
     let recording_id = database.last_insert_rowid();
@@ -1212,7 +1212,7 @@ fn main() {
             analyze_directory
         ])
         .run(tauri::generate_context!())
-        .expect("error while running RoryMetrics");
+        .expect("error while running Metrics");
 }
 
 #[cfg(test)]
