@@ -1,0 +1,20 @@
+[package]
+name = "rorymetrics"
+version = "0.1.0"
+description = "A live device information dashboard"
+authors = ["you"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+battery = "0.7"
+csv = "1"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sysinfo = "0.35"
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+rust_xlsxwriter = "0.92"
